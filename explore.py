@@ -1,3 +1,9 @@
+# A boolean filter selects rows from a dataset that meet the specific condition for it
+
+# df["revenue"] returns a single column, while df[["revenue"]] returns a DataFrame containing that column back
+
+# I would choose pandas because it makes organizing and analyzing large amounts of data faster and easier on me
+
 
 import pandas as pd
 import os
